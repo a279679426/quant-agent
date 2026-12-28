@@ -1,0 +1,147 @@
+[
+    {
+        "strategy": "MovingAverageStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 10,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "short_period": 5,
+            "long_period": 15
+        }
+    },
+    {
+        "strategy": "MovingAverageStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 20,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "short_period": 10,
+            "long_period": 30
+        }
+    },
+    {
+        "strategy": "FourPriceStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 10,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "breakout_threshold": 0.01
+        }
+    },
+    {
+        "strategy": "FourPriceStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 20,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "breakout_threshold": 0.01
+        }
+    },
+    {
+        "strategy": "SmallCapStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 10,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1
+        }
+    },
+    {
+        "strategy": "SmallCapStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 20,
+            "rebalance_days": 7,
+            "check_suspension": false,
+            "min_volume_ratio": -1
+        }
+    },
+    {
+        "strategy": "ContinuousStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 15,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "lookback_days": 5,
+            "buy_days": 3
+        }
+    },
+    {
+        "strategy": "ContinuousStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 20,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "lookback_days": 10,
+            "buy_days": 5
+
+        }
+    },
+    {
+        "strategy": "BollingerBandStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 15,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "window": 20,
+            "num_std": 2
+        }
+    },
+    {
+        "strategy": "BollingerBandStrategy",
+        "test_params": {
+            "initial_cash": 1000000,
+            "commission": 0.0001
+        },
+        "strategy_params": {
+            "max_positions": 15,
+            "rebalance_days": 1,
+            "check_suspension": false,
+            "min_volume_ratio": -1,
+            "window": 60,
+            "num_std": 2
+        }
+    }
+]

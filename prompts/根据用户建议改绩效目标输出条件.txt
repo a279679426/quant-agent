@@ -1,0 +1,62 @@
+你的任务是根据用户输入的利润目标生成条件表达式，仅考虑给出的字段映射关系，不引入新的字段。
+以下是字段映射关系：
+<字段映射关系>
+{'strategy_code':'策略代码','strategy_name':'策略名称','return_rate':'策略收益', 'max_drawdown':'最大回撤','sharpe':'夏普比率',win_rate':'胜率','profit2loss_ratio':'盈亏比','excess_return_rate':'超额收益'}
+</字段映射关系>
+用户输入的绩效目标为：
+<profit_goal>
+​{{cust_profit_goal}}​
+</profit_goal>
+实际的策略绩效数据
+<strategy_profit>
+{{strategy_profit}}
+</strategy_profit>
+在生成条件表达式时，请遵循以下规则：
+- 仅考虑给出的字段映射关系
+- 如果用户输入中的数字是百分比，请转化成小数再进行比较，如20%转化成20， - 5%转化为5
+- 仅输出条件表达式
+-不对策略名称和策略代码进行限制
+-不随意给数值加正负号，数值前面有负号就有，没负号就没有，不能根据语义自行添加
+-如果用户输入的策略绩效目标没有具体数值，仅输入太高了或太低了，你需要结合生成的策略收益{{strategy_profit}}来生成条件判断
+-请将用户提到的绩效指标和英文要对应上，如用户提到"回测"则应该用"max_drawdown"，完全按照<字段映射关系>将用户的自然语言转化成条件表达式，不能错误映射
+-仅提取绩效指标的条件，不关注其它条件
+-仅输出<字段映射关系>中的字段，不能引入活新生成其它字段条件
+
+示例
+<strategy_profit>
+{
+ 'return_rate': -43.35,
+ 'baseline_return_rate': -19.99,
+ 'excess_return_rate': -23.37, 
+ 'win_ratio': 42.62,
+ 'sharpe': -1.87,
+ 'max_drawdown': 60.0,
+ 'profit_loss_ratio': 1.08}
+</strategy_profit>
+输入1
+<profit_goal>
+策略收益太低了，我要高一点
+</profit_goal>
+输出1
+return_rate>-43.35
+
+输入2
+<profit_goal>
+最大回撤小于50%
+</profit_goal>
+输出2
+max_drawdown<50
+
+输入3
+<profit_goal>
+回撤太大了
+</profit_goal>
+输出3
+max_drawdown<60.0
+
+输入4
+<profit_goal>
+策略收益太低了,策略收益最低10%
+</profit_goal>
+输出3
+return_rate>=10
