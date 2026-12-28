@@ -1,6 +1,8 @@
 # Quant Agent · Synthetic Backtests
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/quant-agent.html)
+
+## How can I run a moving-average backtest in Backtrader using synthetic prices?
 
 Explore how a strategy brief becomes a Backtrader configuration. Run on synthetic data first and change one strategy parameter at a time.
 

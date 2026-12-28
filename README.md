@@ -1,6 +1,8 @@
 # 量化策略提示词与回测
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/quant-agent.html)
+
+## 不用行情接口，怎么用 Backtrader 跑均线策略？
 
 从策略意图到参数配置，再到 Backtrader 回测。先用合成行情跑通均线等策略，逐项观察参数怎样改变结果。
 
