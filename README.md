@@ -24,6 +24,8 @@ python src/main.py
 
 ## 使用说明
 
+Python 3.13 已通过 src 目录的语法编译检查。回测仍需按下方说明安装对应版本和依赖。
+
 接口示例可用 `python -m uvicorn api.app_fastapi:app --host 127.0.0.1` 查看。数据库分支可能覆盖表，只在隔离环境中操作。模拟结果仅供研究。
 
 ## 相关文件

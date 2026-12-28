@@ -24,6 +24,8 @@ Read `config/backtest_configs_example.yaml` to understand the strategy fields. T
 
 ## Usage notes
 
+Python 3.13 compiled the source tree. Running the backtest still requires the documented environment and dependencies.
+
 Inspect the API locally with `python -m uvicorn api.app_fastapi:app --host 127.0.0.1`. Database paths can overwrite tables. Use an isolated environment and treat simulated results as research output.
 
 ## Files and resources
